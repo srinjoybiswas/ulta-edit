@@ -1,0 +1,211 @@
+ /* .logo{
+        /* height: 50px;
+        width: 50px; */
+    /* background-color: blue; */
+    /* } */
+    * {
+        padding: 0px;
+        margin: 0px;
+    }
+
+    .logo img {
+        height: 40px;
+    }
+
+    nav {
+        display: flex ;
+        justify-content: space-around;
+        align-items: center;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        border-bottom: 2px solid rgb(120, 126, 88);
+        height: 44px;
+        background-color: rgb(208, 205, 200);
+        position: relative;
+        position: sticky;
+    }
+
+    .right ul {
+        display: flex;
+        gap: 34px;
+    }
+
+    .right ul li {
+        list-style: none;
+        padding: 4px;
+
+    }
+
+    /* head{
+        align-content: space-around;
+    } */
+    .last img {
+        display: flex;
+        height: 25px;
+
+    }
+
+    .search img {
+        /* display: flex;
+        align-items: start; */
+        height: 30px;
+    }
+
+    li {
+        display: flex;
+        align-items: center;
+    }
+
+    head {
+        position: sticky;
+    }
+
+    .first {
+        display: flex;
+        /* background-color: aqua; */
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 63px;
+        margin: 70px;
+        font-family: sans-serif;
+
+
+    }
+
+    .first span {
+        font-size: 40px;
+    }
+
+    .first span img {
+        height: 35px;
+        margin: 0px 23px;
+    }
+
+    .first div {
+        font-size: 14px;
+        text-align: center;
+        width: 35vw;
+    }
+    .first div button{
+        background-color: rgba(100, 169, 249, 0.908);
+        color: rgb(253, 254, 255);
+        padding: 10px 10px;
+        border-radius: 5px;
+        border: none;
+        font-weight: 750;
+        cursor: pointer;
+     
+    }
+     .first div button:hover{
+        background-color: rgb(244, 244, 248);
+        color: rgb(153, 176, 217);
+        border: 2px solid rgb(153, 176, 217) ;
+     }
+    .right li button{
+        color: rgb(0, 9, 18);
+        background-color: rgb(255, 255, 255);
+        border-radius: 3px;
+        border-color: black;
+        font-weight: 400;
+        padding: 4px 10px;
+        
+    }
+    .flex{
+
+    }
+    .flex  .small{
+        font-size: 10px;
+       
+    }
+    .second{
+        display: flex;
+        flex-direction: column;
+        /* justify-content: center; */
+        align-items: center;
+    }
+    .item{
+        display: flex;
+        flex-direction: column-reverse;
+        gap: 10px;
+        text-align: center;
+        border: none;
+        width: 15vw;
+        padding: 10px;
+        /* box-shadow: 12px 5px 30px 5px black; */
+        border-radius :5px;
+        /* display: flex; */
+        align-items: center;
+        background-color: aliceblue;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+       
+        align-items: center;
+        justify-content: center;
+        margin: 15px;
+        padding: 15px;
+        /* display: grid;
+        grid-template-rows: 1fr 1fr 1fr; 
+         */
+        
+    }
+    .item .btn-g{
+        background-color: rgb(16, 229, 16);
+        height: 44px;
+        display: inline-flex;
+        flex-direction: row;
+        border: none;
+        border-radius: 5px;
+        color: white;
+        display: flex;
+        align-items: center;
+        text-align: center;
+        justify-content: center;
+        width: 14vw;
+        padding-top: 12px;
+        margin: 0px 12px;
+        cursor: pointer;
+    }
+    .item .btn-g:hover{
+        background-color: white;
+        color: rgb(104, 202, 104);
+        border: 2px solid rgb(104, 202, 104);
+        
+    }
+    .item .btn-blue{
+        background-color: rgb(5, 87, 238);
+        height: 44px;
+        display: flex;
+        flex-direction: row;
+        border: none;
+        border-radius: 5px;
+        color: white;
+         display: flex;
+        align-items: center;
+        text-align: center;
+        justify-content: center;
+        width: 14vw;
+        padding-top: 12px;
+        margin: 0px 12px;
+        cursor: pointer;
+
+    }
+    .item .btn-blue:hover{
+        background-color: white;
+        color: blue;
+        border: 2px solid blue;
+    }
+    .item-lang{
+        font-weight: 700;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    .grid{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 12PX;
+    }
+    @media only screen and (max-width: 480px) {
+ .grid{
+    grid-template-columns: 1fr;
+
+ }
+
+}
